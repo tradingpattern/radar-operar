@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://operar.radardotrader.blog/sitemap.xml
